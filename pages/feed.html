@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feed | Sanctuary</title>
+  <link rel="stylesheet" href="../src/css/style.css">
+</head>
+<body>
+  <div class="menu">
+    <a href="../index.html">Home</a>
+    <a href="feed.html">Feed</a>
+    <a href="profile.html">Profile</a>
+    <a href="settings.html">Settings</a>
+    <a href="about.html">About</a>
+    <a href="privacy.html">Privacy</a>
+  </div>
+  <div class="main">
+    <h1>Feed</h1>
+    <div class="card">
+      <input type="text" id="text" placeholder="Write something">
+      <input type="checkbox" id="anonymous"> Post anonymously
+      <button type="button" onclick="createPost()">Post</button>
+    </div>
+    <div class="list" id="posts"></div>
+    <p id="message"></p>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="../src/js/main.js"></script>
+  <script>
+    loadPosts(false);
+  </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profile | Sanctuary</title>
+  <link rel="stylesheet" href="../src/css/style.css">
+</head>
+<body>
+  <div class="menu">
+    <a href="../index.html">Home</a>
+    <a href="feed.html">Feed</a>
+    <a href="profile.html">Profile</a>
+    <a href="settings.html">Settings</a>
+    <a href="about.html">About</a>
+    <a href="privacy.html">Privacy</a>
+  </div>
+  <div class="main">
+    <h1 id="name">Profile</h1>
+    <div class="card">
+      <input type="text" id="bio" placeholder="Your bio">
+      <button type="button" onclick="saveBio()">Save bio</button>
+    </div>
+    <h2>My posts</h2>
+    <div class="list" id="posts"></div>
+    <p id="message"></p>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="../src/js/main.js"></script>
+  <script>
+    loadProfile();
+    loadPosts(true);
+  </script>
+</body>
+</html>
