@@ -38,8 +38,7 @@ A lightweight social media app that protects privacy. The midterm brief asked fo
     models.py           database tables
     routers/users.py    accounts, login, profile, privacy
     routers/posts.py    posts and likes
-    requirements.txt      Python packages
-    .vscode/            stops Live Server reloading on database changes
+    requirements.txt    Python packages
 
 ## How to run
 
@@ -100,7 +99,6 @@ Status codes: 200 OK, 201 created, 400 bad input, 401 not logged in, 403 not all
 - Only a username and password are collected.
 - Anonymous posts hide the author's name from other users. The database still records the author.
 - CORS allows only the Live Server addresses.
-- Signup and login are limited to 2 tries per second.
 - `<` in posts is replaced so that typed text is not run as HTML.
 
 ## Limitations
@@ -109,7 +107,3 @@ Status codes: 200 OK, 201 created, 400 bad input, 401 not logged in, 403 not all
 - SHA-256 without a salt is weak for real passwords. Do not reuse a real password.
 - Logging out removes the token from the browser; a copied token stays valid until it expires.
 - Restarting the server logs everyone out, unless the `SECRET_KEY` environment variable is set.
-
-## Credits
-
-Built with help from AI (Claude).
