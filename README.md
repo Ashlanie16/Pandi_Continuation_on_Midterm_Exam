@@ -1,6 +1,3 @@
-Good day po sir amiel, mao ni akong bago nga repo sa WebDev Midterm exam (ako nalang gi make sure nga mag submit ko between sa old nga repo ug kani sir, hehe)
-
-
 # Sanctuary
 
 A lightweight social media app that protects privacy. The midterm brief asked for a frontend-only social app. This final version adds a FastAPI backend with authentication and authorization.
